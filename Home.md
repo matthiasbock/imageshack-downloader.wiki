@@ -13,12 +13,12 @@ Plan
 Functions
 =========
 
- * [login]
- * [get picture list]
- * [get tag list]
- * [get album list]
- * [get album content]
- * [create album]
+ * [[Login]]
+ * [[get picture list]]
+ * [[get tag list]]
+ * [[get album list]]
+ * [[get album content]]
+ * [[create album]]
 
 FUSE
 ====
@@ -33,7 +33,3 @@ memcached
  * http://memcached.org/
  * http://de.wikipedia.org/wiki/Memcached
  * http://pypi.python.org/pypi/python-memcached
-
-License
-=======
-GNU GPL v.2
